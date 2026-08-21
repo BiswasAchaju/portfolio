@@ -8,15 +8,15 @@ import { Button } from "@/components/ui/button";
 import { Download } from "lucide-react";
 
 const personalInfo = [
-  { label: "Name", value: "Suman Acharya" },
+  { label: "Name", value: "Biswas Achaju" },
   { label: "Nationality", value: "Neplease" },
   {
     label: "Freelance",
     value: <span className="text-[#FF014F]">Available</span>,
   },
-  { label: "Address", value: "Kathmandu, Nepal" },
-  { label: "Phone", value: "+977 9815029324" },
-  { label: "Email", value: "acharyas186@gmail.com" },
+  { label: "Address", value: "Dolakha, Nepal" },
+  { label: "Phone", value: "+977 9860577746" },
+  { label: "Email", value: "bishwasachaju111@gmail.com" },
 ];
 
 const skills = [

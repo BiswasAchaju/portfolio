@@ -22,13 +22,13 @@ import { toast } from "sonner";
 
 
 const contactData = {
-  name: "Suman Acharya",
+  name: "Biswas Achaju",
   post: "Full Stack Web Developer",
   description: "I am available for freelance work. Connect with me via phone or email.",
   contact: {
-    phone: "+977 9815029324",
-    email: "acharyas186@gmail.com",
-    address: "Kathmandu, Nepal",
+    phone: "+977 9860577746",
+    email: "bishwasachaju111@gmail.com",
+    address: "Dolakha, Nepal",
   },
   socialLinks: [
     { href: "https://facebook.com", icon: "Facebook" },

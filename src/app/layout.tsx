@@ -30,7 +30,7 @@ const silkscreen700 = Silkscreen({
 })
 
 export const metadata: Metadata = {
-  title: "Suman Acharya",
+  title: "Biswas Achaju",
   description: "Full Stack Developer",
 };
 
