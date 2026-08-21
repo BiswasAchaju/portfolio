@@ -45,7 +45,7 @@ export default function MobileNav() {
             href="/admin"
             className="text-2xl font-playpen-sans font-bold tracking-wider text-primary transition-transform duration-300 hover:scale-105"
           >
-            SUMAN
+            BISWAS
           </Link>
           </div>
         </SheetHeader>

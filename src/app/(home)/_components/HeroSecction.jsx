@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { motion, useAnimation } from "framer-motion";
-import { Github, Linkedin, Twitter, Facebook } from "lucide-react";
+import { Github, Linkedin, Twitter, Facebook, Instagram } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useTheme } from "next-themes";
 
@@ -153,7 +153,7 @@ export default function HeroSection() {
             <h1 className="font-playpen text-5xl font-bold mb-4 tracking-tight">
               I'm{" "}
               <span className="font-silkscreen text-[#FF014F] bg-clip-text text-transparent bg-gradient-to-r from-[#FF014F] to-[#FF6B6B]">
-                SUMAN ACHARYA
+                BISWAS ACHAJU
               </span>
             </h1>
             <h3 className="font-josefin text-2xl mb-6 font-semibold tracking-wide h-10">
